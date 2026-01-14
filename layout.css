@@ -1,0 +1,76 @@
+.container > * {
+  border: 2px solid goldenrod;
+  background-color: blanchedalmond;
+  padding: 30px;
+}
+
+header {
+  grid-area: header;
+}
+nav {
+  grid-area: nav;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+main {
+  grid-area: main;
+  height: 400px;
+}
+#sidebar {
+  grid-area: sidebar;
+}
+#advertise {
+  grid-area: advertise;
+}
+footer {
+  grid-area: footer;
+}
+.container {
+  display: grid;
+  gap: 20px;
+  grid-template-areas:
+    "header header header header header"
+    "nav main main main sidebar"
+    "nav main main main sidebar"
+    "nav main main main advertise"
+    "nav main main main advertise"
+    "footer footer footer footer footer";
+}
+
+@media screen and (max-width: 576px) {
+  nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    justify-content: space-evenly;
+  }
+  .container {
+    grid-template-areas:
+      "header "
+      "nav "
+      "main"
+      "sidebar"
+      "advertise"
+      "footer";
+  }
+}
+@media screen and (min-width: 576px) and (max-width: 992px) {
+  nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    justify-content: space-around;
+  }
+  .container {
+    grid-template-areas:
+      "header header header"
+      "nav nav nav"
+      "sidebar main main"
+      "sidebar main main"
+      "sidebar main main"
+      "advertise footer footer";
+  }
+}

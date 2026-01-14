@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex and Grid</title>
+    <style>
+      .container {
+        display: flex;
+        gap: 10px;
+      }
+      .box {
+        background-color: teal;
+        padding: 20px;
+        border-radius: 2px;
+        color: white;
+      }
+      /* 0px to 576x size screen */
+      @media screen and (max-width: 576px) {
+        .container {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Lets explore flex</h2>
+    <div class="container">
+      <!-- .box*3>h3{box-$}+p>lorem20 -->
+      <div class="box">
+        <h3>box-1</h3>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam enim
+          possimus quidem, tempore mollitia deleniti exercitationem ducimus
+          voluptatum perspiciatis numquam?
+        </p>
+      </div>
+      <div class="box">
+        <h3>box-2</h3>
+        <p>
+          Alias assumenda eos omnis repudiandae ex reiciendis, accusantium
+          dolores ipsa sit iusto quae aspernatur expedita, fugiat voluptates
+          laboriosam blanditiis necessitatibus.
+        </p>
+      </div>
+      <div class="box">
+        <h3>box-3</h3>
+        <p>
+          Et, voluptates optio? Odit nihil, rem hic delectus, consequuntur
+          doloribus quibusdam id dolores molestiae illo sit eum beatae?
+          Necessitatibus, animi?
+        </p>
+      </div>
+    </div>
+    <h1>Some grid layouts</h1>
+    <div>
+      <h3><a href="grid.html" target="_blank">Grid Layout</a></h3>
+    </div>
+    <div>
+      <h3>
+        <a href="layout-grid-using-span.html" target="_blank">Grid with span</a>
+      </h3>
+    </div>
+    <div>
+      <h3>
+        <a href="responsive-using-grid-area.html" target="_blank">Grid area</a>
+      </h3>
+    </div>
+  </body>
+</html>

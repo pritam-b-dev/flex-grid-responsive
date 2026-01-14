@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>grid layout one</title>
+    <style>
+      .container {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-rows: repeat(3, 1fr) 100px 100px;
+        gap: 20px;
+      }
+      .box {
+        background-color: darkgray;
+        padding: 20px;
+      }
+      #sidebar {
+        grid-row: span 5;
+      }
+      #content-box {
+        grid-row: span 1;
+        grid-column: span 1;
+      }
+      #footer {
+        grid-column: span 3;
+        grid-row: span 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box" id="sidebar">
+        <h4>box-1</h4>
+      </div>
+      <div class="box" id="content-box">
+        <h4>box-2</h4>
+      </div>
+      <div class="box" id="content-box">
+        <h4>box-3</h4>
+      </div>
+      <div class="box" id="content-box">
+        <h4>box-4</h4>
+      </div>
+      <div class="box" id="content-box">
+        <h4>box-5</h4>
+      </div>
+      <div class="box" id="content-box">
+        <h4>box-6</h4>
+      </div>
+      <div class="box" id="content-box">
+        <h4>box-7</h4>
+      </div>
+      <div class="box" id="content-box">
+        <h4>box-8</h4>
+      </div>
+      <div class="box" id="content-box">
+        <h4>box-9</h4>
+      </div>
+      <div class="box" id="content-box">
+        <h4>box-10</h4>
+      </div>
+      <div class="box" id="footer">
+        <h4>box-11</h4>
+      </div>
+      <div class="box" id="footer">
+        <h4>box-12</h4>
+      </div>
+    </div>
+  </body>
+</html>
